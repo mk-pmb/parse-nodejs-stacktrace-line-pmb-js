@@ -1,0 +1,29 @@
+{ "name": "parse-nodejs-stacktrace-line-pmb",
+  "version": "0.0.0",
+  "description": "Parse a node.js stack trace line.",
+  "keywords": [],
+
+  "author": "M.K. (https://github.com/mk-pmb)",
+  "homepage": "https://github.com/mk-pmb/parse-nodejs-stacktrace-line-pmb-js/#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mk-pmb/parse-nodejs-stacktrace-line-pmb-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mk-pmb/parse-nodejs-stacktrace-line-pmb-js/issues"
+  },
+  "contributors": [],
+
+  "private": false, "license": "ISC",
+
+  "scripts": { "test": "elp && nodejs test/all.mjs" },
+  "directories": { "test": "test" },
+  "eslintConfig": { "extends": "nodejs-pmb" },
+
+  "dependencies": {},
+  "devDependencies": {
+  },
+
+
+  "engines": { "npm": ">=7.0.0", "node": ">=24.0.0" }
+}
