@@ -1,5 +1,5 @@
 { "name": "parse-nodejs-stacktrace-line-pmb",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Parse a node.js stack trace line.",
   "keywords": [],
 
