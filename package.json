@@ -1,5 +1,5 @@
 { "name": "parse-nodejs-stacktrace-line-pmb",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Parse a node.js stack trace line.",
   "keywords": [],
 
@@ -22,10 +22,11 @@
 
   "dependencies": {},
   "devDependencies": {
-    "eslint-config-nodejs-pmb": "^0.3.20",
+    "eslint-config-nodejs-pmb": "^0.3.19",
     "eslint-plugin-json-light-pmb": "^1.0.7",
     "eslint-plugin-n": "^18.6.0",
-    "eslint-pretty-pmb": "^1.0.7"
+    "eslint-pretty-pmb": "^1.0.7",
+    "p-tape": "^4.0.2"
   },
 
 
