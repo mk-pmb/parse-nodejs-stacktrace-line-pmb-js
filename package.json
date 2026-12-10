@@ -22,6 +22,10 @@
 
   "dependencies": {},
   "devDependencies": {
+    "eslint-config-nodejs-pmb": "^0.3.20",
+    "eslint-plugin-json-light-pmb": "^1.0.7",
+    "eslint-plugin-n": "^18.6.0",
+    "eslint-pretty-pmb": "^1.0.7"
   },
 
 
